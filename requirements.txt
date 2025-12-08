@@ -1,0 +1,16 @@
+scrapy==2.11.1
+beautifulsoup4==4.12.3
+lxml==5.2.2
+requests==2.32.3
+
+numpy==1.26.4
+scipy==1.12.0
+scikit-learn==1.4.2
+
+pandas==2.2.2
+
+tqdm==4.66.4
+joblib==1.4.0
+
+# Optional utilities that scikit-learn relies on
+threadpoolctl==3.5.0
