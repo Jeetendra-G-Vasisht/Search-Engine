@@ -1,0 +1,43 @@
+query_id,query_text,document_id,similarity_score,rank
+Q1,Japanese salaryman losing job,0,0.2460726346125696,1
+Q1,Japanese salaryman losing job,30,0.2460726346125696,2
+Q1,Japanese salaryman losing job,15,0.14960253925190248,3
+Q1,Japanese salaryman losing job,41,0.14960253925190248,4
+Q1,Japanese salaryman losing job,7,0.07296645471629667,5
+Q2,supernatural ability to see ghosts,16,0.39939594689343705,1
+Q2,supernatural ability to see ghosts,59,0.39939594689343705,2
+Q3,filipino romantic comedy film,9,0.2782084947107977,1
+Q3,filipino romantic comedy film,40,0.2782084947107977,2
+Q3,filipino romantic comedy film,14,0.08071033699828975,3
+Q3,filipino romantic comedy film,45,0.08071033699828975,4
+Q3,filipino romantic comedy film,25,0.060169509182629775,5
+Q4,young man trying to make money for marriage,15,0.4197061831323289,1
+Q4,young man trying to make money for marriage,41,0.4197061831323289,2
+Q4,young man trying to make money for marriage,10,0.18313687735354575,3
+Q4,young man trying to make money for marriage,38,0.18313687735354575,4
+Q4,young man trying to make money for marriage,22,0.15017818241101025,5
+Q5,free-diving champion and expert safety diver,20,0.4988079233081581,1
+Q5,free-diving champion and expert safety diver,52,0.4988079233081581,2
+Q5,free-diving champion and expert safety diver,19,0.06481458589435685,3
+Q5,free-diving champion and expert safety diver,58,0.06481458589435685,4
+Q5,free-diving champion and expert safety diver,3,0.02943595484581435,5
+Q6,underground fight club revenge,7,0.3926626040487129,1
+Q6,underground fight club revenge,35,0.3926626040487129,2
+Q6,underground fight club revenge,4,0.09724672130467946,3
+Q6,underground fight club revenge,36,0.09724672130467946,4
+Q7,Pastry making young man passion,10,0.47276668673503386,1
+Q7,Pastry making young man passion,38,0.47276668673503386,2
+Q7,Pastry making young man passion,24,0.12661941419784856,3
+Q7,Pastry making young man passion,50,0.12661941419784856,4
+Q7,Pastry making young man passion,22,0.12432993624815174,5
+Q8,policeman arresting terrorist,3,0.25904382728384556,1
+Q8,policeman arresting terrorist,34,0.25904382728384556,2
+Q9,documentary on Queen and Adam Lambert,27,0.6682304185104107,1
+Q9,documentary on Queen and Adam Lambert,48,0.6682304185104107,2
+Q9,documentary on Queen and Adam Lambert,6,0.09143174041264643,3
+Q9,documentary on Queen and Adam Lambert,31,0.09143174041264643,4
+Q10,Youtubers unleashing 1500-year-old evil,26,0.5697936632743021,1
+Q10,Youtubers unleashing 1500-year-old evil,55,0.5697936632743021,2
+Q10,Youtubers unleashing 1500-year-old evil,14,0.12015938075681974,3
+Q10,Youtubers unleashing 1500-year-old evil,45,0.12015938075681974,4
+Q10,Youtubers unleashing 1500-year-old evil,6,0.07032579782174869,5
