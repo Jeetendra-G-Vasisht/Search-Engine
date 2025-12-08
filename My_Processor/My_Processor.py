@@ -78,25 +78,6 @@ def search():
     if not results:
         return jsonify({'message': 'No matching products found'}), 404
     
-    # # -------------------------------------------------
-    # # 🔥 CSV LOGGING — Append results to queries_and_results.csv
-    # # -------------------------------------------------
-    # with open("queries_and_results.csv", "a", newline="", encoding="utf-8") as f:
-    #     writer = csv.writer(f)
-
-    #     # Write header only once (if file is empty)
-    #     if f.tell() == 0:
-    #         writer.writerow(["query", "document_id", "similarity_score", "rank"])
-
-    #     # Write ranked results
-    #     for rank, result in enumerate(results, start=1):
-    #         writer.writerow([
-    #             query,
-    #             results.index(result),                # document_id (index in list)
-    #             result["cosine_similarity_score"],    # similarity score
-    #             rank                                   # rank
-    #         ])
-    # # -------------------------------------------------
 
     return jsonify(results)
 
